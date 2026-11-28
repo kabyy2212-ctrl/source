@@ -2,10 +2,10 @@ module.exports = {
   prefix: '+',
 
   // Salon où arrivent les candidatures (ID)
-  salonCandidatures: 'ID_DU_SALON',
+  salonCandidatures: '1576220166885216277',
 
   // Rôle donné quand la candidature est acceptée (ID)
-  roleWhitelist: 'ID_DU_ROLE_WHITELIST',
+  roleWhitelist: '1576218912758964317',
 
   // Rôles staff qui peuvent accepter/refuser (IDs). Vide = permission "Gérer les rôles" requise
   rolesStaff: [],
@@ -25,9 +25,7 @@ module.exports = {
   // label : 45 caractères max | long : true = grand champ de texte
   questions: [
     { id: 'age',     label: 'Quel âge as-tu ?',                 placeholder: 'Ex : 18',                 long: false, required: true, max: 3 },
-    { id: 'exp',     label: 'Ton expérience en RP ?',           placeholder: 'Raconte ton parcours...', long: true,  required: true, max: 1000 },
-    { id: 'perso',   label: "Présente ton personnage",          placeholder: 'Nom, histoire, caractère...', long: true, required: true, max: 1000 },
-    { id: 'regles',  label: 'As-tu lu le règlement ? (oui/non)', placeholder: 'oui',                    long: false, required: true, max: 10 },
+    { id: 'perso',   label: "Quesque tu pourrais apporter au serveur ?",          placeholder: 'Quesque tu pourrais apporter au serveur...', long: true, required: true, max: 1000 },
     { id: 'motiv',   label: 'Pourquoi nous rejoindre ?',        placeholder: 'Tes motivations...',      long: true,  required: false, max: 1000 },
   ],
 };
